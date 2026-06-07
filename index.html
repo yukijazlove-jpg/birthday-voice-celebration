@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Birthday Voice Celebration 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="confetti"></div>
+    
+    <!-- Background Music Player -->
+    <div class="music-control">
+        <audio id="bgMusic" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+        <button id="musicToggle" class="music-btn" title="Toggle Music">
+            🔊 Music
+        </button>
+        <input type="range" id="volumeControl" min="0" max="100" value="50" class="volume-slider">
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🎂 Happy Birthday! 🎂</h1>
+            <p class="subtitle">Celebrate with Voice Messages & Birthday Wishes</p>
+        </div>
+
+        <!-- Birthday Messages Section -->
+        <div class="section messages-section">
+            <h2>💌 Birthday Messages</h2>
+            <div class="messages-grid">
+                <div class="message-card">
+                    <p>"Another year older, but your spirit stays forever young! Happy Birthday to someone truly special. 💫"</p>
+                </div>
+                <div class="message-card">
+                    <p>"You're not getting older, you're just becoming a limited edition! 🎉 Happy Birthday!"</p>
+                </div>
+                <div class="message-card">
+                    <p>"Here's to another year of adventures, laughter, and making beautiful memories. Happy Birthday! 🌟"</p>
+                </div>
+                <div class="message-card">
+                    <p>"Congratulations on surviving another year around the sun! You're doing great. 🎂😄"</p>
+                </div>
+                <div class="message-card">
+                    <p>"On your special day, I want you to know how grateful I am for your friendship. Here's to you! 🎈"</p>
+                </div>
+                <div class="message-card">
+                    <p>"Wishing you a day filled with cake, laughter, and all the things you love. Happy Birthday! 🎊"</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Voice Recording Section -->
+        <div class="section voice-section">
+            <h2>🎤 Record Your Voice Message</h2>
+            <div class="recording-controls">
+                <button id="recordBtn" class="btn btn-primary">🎙️ Start Recording</button>
+                <button id="stopBtn" class="btn btn-danger" disabled>⏹️ Stop Recording</button>
+                <button id="playBtn" class="btn btn-secondary" disabled>▶️ Play Recording</button>
+                <button id="downloadBtn" class="btn btn-success" disabled>⬇️ Download</button>
+                <button id="clearBtn" class="btn btn-warning" disabled>🗑️ Clear</button>
+            </div>
+            <div class="recording-status" id="recordingStatus"></div>
+            <div class="wave-animation" id="waveAnimation"></div>
+        </div>
+
+        <!-- Saved Voice Messages -->
+        <div class="section saved-section">
+            <h2>🎵 Saved Voice Messages</h2>
+            <div id="savedMessages" class="saved-messages-list">
+                <p class="empty-message">No saved messages yet. Record one to get started! 🎤</p>
+            </div>
+        </div>
+
+        <!-- Share Section -->
+        <div class="section share-section">
+            <h2>🎁 Share the Joy</h2>
+            <button id="shareBtn" class="btn btn-info">📤 Share This Page</button>
+            <p class="share-text">Send this link to celebrate together!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
